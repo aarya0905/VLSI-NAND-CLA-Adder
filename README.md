@@ -16,12 +16,4 @@ Report: `Gudipati_Aarya_2025102077.pdf`
 - `tech/` TSMC 180 nm models and the Magic tech file
 - `images/` figures used in the report
 
-## Run
-
-- `./run_spice.command` runs the SPICE simulations in ngspice
-- `./run_verilog.command` runs all Verilog testbenches, synthesis and waveforms
-- `./open_magic.command <name>` opens a layout, for example `top4`, `cla4` or `dff_hand`
-
-If macOS blocks a `.command` file: right-click it, Open, then Open again.
-
 Big layouts first show only grey boxes. In the Magic console type `box -50 -50 7000 600`, then `expand`, then `box 0 0 1 1`, then `view`.
