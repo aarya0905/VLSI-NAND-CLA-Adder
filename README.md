@@ -1,31 +1,27 @@
-VLSI course project - final submission
-Gudipati Aarya (2025102077)
+# VLSI Design Course Project
 
-Gudipati_Aarya_2025102077.pdf   the report to submit
-FPGA_lab_steps.pdf              what to do in the FPGA lab
+Gudipati Aarya, 2025102077. TSMC 180 nm, VDD = 1.8 V.
 
-Double-click:
-  run_verilog.command   Verilog testbenches, Yosys synthesis, post-synthesis
-                        simulation, FPGA board files check; then opens the
-                        waveforms (GTKWave, or Surfer installed with brew)
-  run_spice.command     menu of the SPICE simulations (Part I and Part II);
-                        each runs in ngspice and opens its plot window
-                        (type quit to go back)
+Part I: 4-bit NAND-only carry look-ahead adder with flip-flops. Part II: SIMD-reconfigurable 8-bit adder. Part III: Verilog and FPGA.
 
-Waveform pictures are saved in images/verilog and images/spice.
+Report: `Gudipati_Aarya_2025102077.pdf`
 
-Folders:
-  verilog/rtl     design files (gates, CLA, flip-flop, top level, SIMD)
-  verilog/tb      testbenches
-  verilog/synth   Yosys script (synth.ys)
-  verilog/fpga    FPGA board files (Boolean board), pin files and Vivado build scripts
-  verilog/waves   GTKWave signal setups (.gtkw)
-  spice/          testbenches
-  spice/netlists  transistor netlists (schematic)
-  tech/           TSMC 180nm models and the Magic tech file
+## Folders
 
-FPGA lab: copy the verilog folder to the lab PC and double-click
-  verilog/fpga/build_part1.bat (Part I) or build_part2.bat (Part II).
-If macOS blocks a .command file: right-click it, Open, then Open again.
-magic/ : Magic layouts (run open_magic.command [cellname], default dff_hand = hand-built flip-flop; top4 = full circuit)
-Understanding_Guide_and_FPGA_Steps.pdf : explanation of the whole project + what to do in the FPGA lab
+- `spice/` testbenches, `spice/netlists/` transistor netlists
+- `magic/` Magic layouts (keep all `.mag` files together, the `*_route.mag` files are sub-cells)
+- `verilog/rtl` design files, `verilog/tb` testbenches, `verilog/synth` Yosys script
+- `verilog/fpga` FPGA design files, pin files and the two zips for upload
+- `verilog/waves` GTKWave signal setups
+- `tech/` TSMC 180 nm models and the Magic tech file
+- `images/` figures used in the report
+
+## Run
+
+- `./run_spice.command` runs the SPICE simulations in ngspice
+- `./run_verilog.command` runs all Verilog testbenches, synthesis and waveforms
+- `./open_magic.command <name>` opens a layout, for example `top4`, `cla4` or `dff_hand`
+
+If macOS blocks a `.command` file: right-click it, Open, then Open again.
+
+Big layouts first show only grey boxes. In the Magic console type `box -50 -50 7000 600`, then `expand`, then `box 0 0 1 1`, then `view`.

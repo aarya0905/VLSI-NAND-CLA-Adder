@@ -4,7 +4,6 @@ export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
 ROOT=$PWD
 open -a XQuartz; export DISPLAY=:0
 run() {
-  python3 "$ROOT/spice/save_plot.py" "$1" "$ROOT/images/spice" 2>/dev/null
   echo "ngspice is running. The plot window opens on its own; type  quit  here to come back to the menu."
   (cd "$(dirname "$1")" && ngspice "$(basename "$1")")
 }

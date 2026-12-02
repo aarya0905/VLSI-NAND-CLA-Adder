@@ -17,8 +17,6 @@ iverilog -o post3 ../tb/tb_simd8_post.v ../synth/simd8_synth.v $Y/simcells.v && 
 iverilog -o post4 ../tb/tb_simd8_post.v ../synth/simd8_fpga_synth.v $Y/xilinx/cells_sim.v && vvp -n post4 | grep -v finish
 echo "=== FPGA board files"
 iverilog -o tf ../tb/tb_fpga.v ../fpga/fpga_part1.v ../fpga/fpga_part2.v ../rtl/gates.v ../rtl/cla4_behav.v ../rtl/cla4_nand.v ../rtl/simd8.v ../rtl/top4.v && vvp -n tf | grep -v finish
-cd ..
-for t in tb_cla4 tb_dff tb_top4 tb_simd8; do python3 waves/save_wave.py $t ../images/verilog 2>/dev/null && echo "image saved: images/verilog/$t.png"; done
 viewer() {
   if command -v gtkwave >/dev/null; then gtkwave "sim/$1.vcd" "waves/$1.gtkw" >/dev/null 2>&1 &
   elif [ -d /Applications/gtkwave.app ]; then open -a gtkwave --args "$PWD/sim/$1.vcd" "$PWD/waves/$1.gtkw"
