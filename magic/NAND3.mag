@@ -1,0 +1,110 @@
+magic
+tech scmos
+timestamp 1794495937
+<< checkpaint >>
+rect -71 25 141 217
+rect -67 -67 137 25
+<< nwell >>
+rect -4 92 74 150
+<< ntransistor >>
+rect 14 12 16 30
+rect 34 12 36 30
+rect 54 12 56 30
+<< ptransistor >>
+rect 14 122 16 134
+rect 34 122 36 134
+rect 54 122 56 134
+<< ndiffusion >>
+rect 7 12 14 30
+rect 16 12 34 30
+rect 36 12 54 30
+rect 56 12 63 30
+<< pdiffusion >>
+rect 7 122 14 134
+rect 16 122 23 134
+rect 27 122 34 134
+rect 36 122 43 134
+rect 47 122 54 134
+rect 56 122 63 134
+<< ndcontact >>
+rect 3 12 7 30
+rect 63 12 67 30
+<< pdcontact >>
+rect 3 122 7 134
+rect 23 122 27 134
+rect 43 122 47 134
+rect 63 122 67 134
+<< psubstratepcontact >>
+rect 3 2 7 6
+rect 23 2 27 6
+rect 43 2 47 6
+rect 63 2 67 6
+<< nsubstratencontact >>
+rect 3 140 7 144
+rect 23 140 27 144
+rect 43 140 47 144
+rect 63 140 67 144
+<< polysilicon >>
+rect 14 134 16 137
+rect 34 134 36 137
+rect 54 134 56 137
+rect 14 55 16 122
+rect 34 55 36 122
+rect 14 30 16 49
+rect 34 30 36 49
+rect 54 45 56 122
+rect 54 30 56 39
+rect 14 9 16 12
+rect 34 9 36 12
+rect 54 9 56 12
+<< metal1 >>
+rect 0 144 70 146
+rect 0 140 3 144
+rect 7 140 23 144
+rect 27 140 43 144
+rect 47 140 63 144
+rect 67 140 70 144
+rect 0 138 70 140
+rect 23 134 27 138
+rect 63 134 67 138
+rect 3 45 7 122
+rect 43 45 47 122
+rect 3 30 7 39
+rect 63 8 67 12
+rect 0 6 70 8
+rect 0 2 3 6
+rect 7 2 23 6
+rect 27 2 43 6
+rect 47 2 63 6
+rect 67 2 70 6
+rect 0 0 70 2
+<< m2contact >>
+rect 42 39 48 45
+<< pm12contact >>
+rect 12 49 18 55
+rect 32 49 38 55
+rect 52 39 58 45
+<< metal2 >>
+rect 18 50 22 54
+rect 38 50 42 54
+rect 8 40 42 44
+rect 58 40 62 44
+<< m3contact >>
+rect 22 49 28 55
+rect 42 49 48 55
+rect 62 39 68 45
+<< m123contact >>
+rect 2 39 8 45
+<< metal3 >>
+rect 3 45 7 150
+rect 23 55 27 150
+rect 43 55 47 150
+rect 63 45 67 150
+<< labels >>
+rlabel metal3 3 146 7 150 1 Y
+rlabel metal3 23 146 27 150 1 A
+rlabel metal3 43 146 47 150 1 B
+rlabel metal3 63 146 67 150 1 C
+rlabel metal1 0 138 4 146 1 VDD
+rlabel metal1 0 0 4 8 1 GND
+<< end >>

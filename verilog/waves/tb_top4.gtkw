@@ -1,0 +1,19 @@
+[timestart] 0
+@28
+tb_top4.clk
+@22
+tb_top4.a[3:0]
+@22
+tb_top4.b[3:0]
+@28
+tb_top4.c0
+@22
+tb_top4.dut.a_r[3:0]
+@22
+tb_top4.dut.b_r[3:0]
+@22
+tb_top4.dut.s[3:0]
+@22
+tb_top4.s[3:0]
+@28
+tb_top4.co

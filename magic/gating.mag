@@ -1,0 +1,20 @@
+magic
+tech scmos
+timestamp 1794496347
+use gating_route  gating_route_0
+timestamp 1794496347
+transform 1 0 0 0 1 0
+box 0 0 108 183
+use INV  gt_ms
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 34 150
+use NAND2  gt_nd
+timestamp 1794495937
+transform 1 0 30 0 1 0
+box -4 0 54 150
+use INV  gt_o
+timestamp 1794495937
+transform 1 0 80 0 1 0
+box -4 0 34 150
+<< end >>

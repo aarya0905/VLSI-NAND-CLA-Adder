@@ -1,0 +1,576 @@
+magic
+tech scmos
+timestamp 1794496345
+use NAND2  cl_c1
+timestamp 1794495937
+transform 1 0 3790 0 1 0
+box -4 0 54 150
+use NAND3  cl_c2
+timestamp 1794495937
+transform 1 0 3960 0 1 0
+box -4 0 74 150
+use NAND4  cl_c3
+timestamp 1794495937
+transform 1 0 4240 0 1 0
+box -4 0 94 150
+use NAND2  cl_c4
+timestamp 1794495937
+transform 1 0 4830 0 1 0
+box -4 0 54 150
+use INV  cl_Gb
+timestamp 1794495937
+transform 1 0 4630 0 1 0
+box -4 0 34 150
+use NAND4  cl_G
+timestamp 1794495937
+transform 1 0 4540 0 1 0
+box -4 0 94 150
+use INV  cl_P
+timestamp 1794495937
+transform 1 0 4750 0 1 0
+box -4 0 34 150
+use NAND4  cl_Pb
+timestamp 1794495937
+transform 1 0 4660 0 1 0
+box -4 0 94 150
+use NAND2  cl_t10
+timestamp 1794495937
+transform 1 0 3740 0 1 0
+box -4 0 54 150
+use NAND3  cl_t20
+timestamp 1794495937
+transform 1 0 3890 0 1 0
+box -4 0 74 150
+use NAND2  cl_t21
+timestamp 1794495937
+transform 1 0 3840 0 1 0
+box -4 0 54 150
+use NAND4  cl_t30
+timestamp 1794495937
+transform 1 0 4150 0 1 0
+box -4 0 94 150
+use NAND3  cl_t31
+timestamp 1794495937
+transform 1 0 4080 0 1 0
+box -4 0 74 150
+use NAND2  cl_t32
+timestamp 1794495937
+transform 1 0 4030 0 1 0
+box -4 0 54 150
+use NAND2  cl_t40
+timestamp 1794495937
+transform 1 0 4780 0 1 0
+box -4 0 54 150
+use NAND4  cl_t41
+timestamp 1794495937
+transform 1 0 4450 0 1 0
+box -4 0 94 150
+use NAND3  cl_t42
+timestamp 1794495937
+transform 1 0 4380 0 1 0
+box -4 0 74 150
+use NAND2  cl_t43
+timestamp 1794495937
+transform 1 0 4330 0 1 0
+box -4 0 54 150
+use NAND2  fi_a0_g1
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 54 150
+use NAND2  fi_a0_g2
+timestamp 1794495937
+transform 1 0 50 0 1 0
+box -4 0 54 150
+use NAND3  fi_a0_g3
+timestamp 1794495937
+transform 1 0 100 0 1 0
+box -4 0 74 150
+use NAND2  fi_a0_g4
+timestamp 1794495937
+transform 1 0 170 0 1 0
+box -4 0 54 150
+use NAND2  fi_a0_g5
+timestamp 1794495937
+transform 1 0 220 0 1 0
+box -4 0 54 150
+use NAND2  fi_a0_g6
+timestamp 1794495937
+transform 1 0 270 0 1 0
+box -4 0 54 150
+use NAND2  fi_a1_g1
+timestamp 1794495937
+transform 1 0 320 0 1 0
+box -4 0 54 150
+use NAND2  fi_a1_g2
+timestamp 1794495937
+transform 1 0 370 0 1 0
+box -4 0 54 150
+use NAND3  fi_a1_g3
+timestamp 1794495937
+transform 1 0 420 0 1 0
+box -4 0 74 150
+use NAND2  fi_a1_g4
+timestamp 1794495937
+transform 1 0 490 0 1 0
+box -4 0 54 150
+use NAND2  fi_a1_g5
+timestamp 1794495937
+transform 1 0 540 0 1 0
+box -4 0 54 150
+use NAND2  fi_a1_g6
+timestamp 1794495937
+transform 1 0 590 0 1 0
+box -4 0 54 150
+use NAND2  fi_a2_g1
+timestamp 1794495937
+transform 1 0 640 0 1 0
+box -4 0 54 150
+use NAND2  fi_a2_g2
+timestamp 1794495937
+transform 1 0 690 0 1 0
+box -4 0 54 150
+use NAND3  fi_a2_g3
+timestamp 1794495937
+transform 1 0 740 0 1 0
+box -4 0 74 150
+use NAND2  fi_a2_g4
+timestamp 1794495937
+transform 1 0 810 0 1 0
+box -4 0 54 150
+use NAND2  fi_a2_g5
+timestamp 1794495937
+transform 1 0 860 0 1 0
+box -4 0 54 150
+use NAND2  fi_a2_g6
+timestamp 1794495937
+transform 1 0 910 0 1 0
+box -4 0 54 150
+use NAND2  fi_a3_g1
+timestamp 1794495937
+transform 1 0 960 0 1 0
+box -4 0 54 150
+use NAND2  fi_a3_g2
+timestamp 1794495937
+transform 1 0 1010 0 1 0
+box -4 0 54 150
+use NAND3  fi_a3_g3
+timestamp 1794495937
+transform 1 0 1060 0 1 0
+box -4 0 74 150
+use NAND2  fi_a3_g4
+timestamp 1794495937
+transform 1 0 1130 0 1 0
+box -4 0 54 150
+use NAND2  fi_a3_g5
+timestamp 1794495937
+transform 1 0 1180 0 1 0
+box -4 0 54 150
+use NAND2  fi_a3_g6
+timestamp 1794495937
+transform 1 0 1230 0 1 0
+box -4 0 54 150
+use NAND2  fi_b0_g1
+timestamp 1794495937
+transform 1 0 1280 0 1 0
+box -4 0 54 150
+use NAND2  fi_b0_g2
+timestamp 1794495937
+transform 1 0 1330 0 1 0
+box -4 0 54 150
+use NAND3  fi_b0_g3
+timestamp 1794495937
+transform 1 0 1380 0 1 0
+box -4 0 74 150
+use NAND2  fi_b0_g4
+timestamp 1794495937
+transform 1 0 1450 0 1 0
+box -4 0 54 150
+use NAND2  fi_b0_g5
+timestamp 1794495937
+transform 1 0 1500 0 1 0
+box -4 0 54 150
+use NAND2  fi_b0_g6
+timestamp 1794495937
+transform 1 0 1550 0 1 0
+box -4 0 54 150
+use NAND2  fi_b1_g1
+timestamp 1794495937
+transform 1 0 1600 0 1 0
+box -4 0 54 150
+use NAND2  fi_b1_g2
+timestamp 1794495937
+transform 1 0 1650 0 1 0
+box -4 0 54 150
+use NAND3  fi_b1_g3
+timestamp 1794495937
+transform 1 0 1700 0 1 0
+box -4 0 74 150
+use NAND2  fi_b1_g4
+timestamp 1794495937
+transform 1 0 1770 0 1 0
+box -4 0 54 150
+use NAND2  fi_b1_g5
+timestamp 1794495937
+transform 1 0 1820 0 1 0
+box -4 0 54 150
+use NAND2  fi_b1_g6
+timestamp 1794495937
+transform 1 0 1870 0 1 0
+box -4 0 54 150
+use NAND2  fi_b2_g1
+timestamp 1794495937
+transform 1 0 1920 0 1 0
+box -4 0 54 150
+use NAND2  fi_b2_g2
+timestamp 1794495937
+transform 1 0 1970 0 1 0
+box -4 0 54 150
+use NAND3  fi_b2_g3
+timestamp 1794495937
+transform 1 0 2020 0 1 0
+box -4 0 74 150
+use NAND2  fi_b2_g4
+timestamp 1794495937
+transform 1 0 2090 0 1 0
+box -4 0 54 150
+use NAND2  fi_b2_g5
+timestamp 1794495937
+transform 1 0 2140 0 1 0
+box -4 0 54 150
+use NAND2  fi_b2_g6
+timestamp 1794495937
+transform 1 0 2190 0 1 0
+box -4 0 54 150
+use NAND2  fi_b3_g1
+timestamp 1794495937
+transform 1 0 2240 0 1 0
+box -4 0 54 150
+use NAND2  fi_b3_g2
+timestamp 1794495937
+transform 1 0 2290 0 1 0
+box -4 0 54 150
+use NAND3  fi_b3_g3
+timestamp 1794495937
+transform 1 0 2340 0 1 0
+box -4 0 74 150
+use NAND2  fi_b3_g4
+timestamp 1794495937
+transform 1 0 2410 0 1 0
+box -4 0 54 150
+use NAND2  fi_b3_g5
+timestamp 1794495937
+transform 1 0 2460 0 1 0
+box -4 0 54 150
+use NAND2  fi_b3_g6
+timestamp 1794495937
+transform 1 0 2510 0 1 0
+box -4 0 54 150
+use NAND2  fi_c0_g1
+timestamp 1794495937
+transform 1 0 2560 0 1 0
+box -4 0 54 150
+use NAND2  fi_c0_g2
+timestamp 1794495937
+transform 1 0 2610 0 1 0
+box -4 0 54 150
+use NAND3  fi_c0_g3
+timestamp 1794495937
+transform 1 0 2660 0 1 0
+box -4 0 74 150
+use NAND2  fi_c0_g4
+timestamp 1794495937
+transform 1 0 2730 0 1 0
+box -4 0 54 150
+use NAND2  fi_c0_g5
+timestamp 1794495937
+transform 1 0 2780 0 1 0
+box -4 0 54 150
+use NAND2  fi_c0_g6
+timestamp 1794495937
+transform 1 0 2830 0 1 0
+box -4 0 54 150
+use NAND2  fo_cout_g1
+timestamp 1794495937
+transform 1 0 7110 0 1 0
+box -4 0 54 150
+use NAND2  fo_cout_g2
+timestamp 1794495937
+transform 1 0 7160 0 1 0
+box -4 0 54 150
+use NAND3  fo_cout_g3
+timestamp 1794495937
+transform 1 0 7210 0 1 0
+box -4 0 74 150
+use NAND2  fo_cout_g4
+timestamp 1794495937
+transform 1 0 7280 0 1 0
+box -4 0 54 150
+use NAND2  fo_cout_g5
+timestamp 1794495937
+transform 1 0 7330 0 1 0
+box -4 0 54 150
+use NAND2  fo_cout_g6
+timestamp 1794495937
+transform 1 0 7410 0 1 0
+box -4 0 54 150
+use NAND2  fo_s0_g1
+timestamp 1794495937
+transform 1 0 5710 0 1 0
+box -4 0 54 150
+use NAND2  fo_s0_g2
+timestamp 1794495937
+transform 1 0 5760 0 1 0
+box -4 0 54 150
+use NAND3  fo_s0_g3
+timestamp 1794495937
+transform 1 0 5810 0 1 0
+box -4 0 74 150
+use NAND2  fo_s0_g4
+timestamp 1794495937
+transform 1 0 5880 0 1 0
+box -4 0 54 150
+use NAND2  fo_s0_g5
+timestamp 1794495937
+transform 1 0 5930 0 1 0
+box -4 0 54 150
+use NAND2  fo_s0_g6
+timestamp 1794495937
+transform 1 0 6010 0 1 0
+box -4 0 54 150
+use NAND2  fo_s1_g1
+timestamp 1794495937
+transform 1 0 6060 0 1 0
+box -4 0 54 150
+use NAND2  fo_s1_g2
+timestamp 1794495937
+transform 1 0 6110 0 1 0
+box -4 0 54 150
+use NAND3  fo_s1_g3
+timestamp 1794495937
+transform 1 0 6160 0 1 0
+box -4 0 74 150
+use NAND2  fo_s1_g4
+timestamp 1794495937
+transform 1 0 6230 0 1 0
+box -4 0 54 150
+use NAND2  fo_s1_g5
+timestamp 1794495937
+transform 1 0 6280 0 1 0
+box -4 0 54 150
+use NAND2  fo_s1_g6
+timestamp 1794495937
+transform 1 0 6360 0 1 0
+box -4 0 54 150
+use NAND2  fo_s2_g1
+timestamp 1794495937
+transform 1 0 6410 0 1 0
+box -4 0 54 150
+use NAND2  fo_s2_g2
+timestamp 1794495937
+transform 1 0 6460 0 1 0
+box -4 0 54 150
+use NAND3  fo_s2_g3
+timestamp 1794495937
+transform 1 0 6510 0 1 0
+box -4 0 74 150
+use NAND2  fo_s2_g4
+timestamp 1794495937
+transform 1 0 6580 0 1 0
+box -4 0 54 150
+use NAND2  fo_s2_g5
+timestamp 1794495937
+transform 1 0 6630 0 1 0
+box -4 0 54 150
+use NAND2  fo_s2_g6
+timestamp 1794495937
+transform 1 0 6710 0 1 0
+box -4 0 54 150
+use NAND2  fo_s3_g1
+timestamp 1794495937
+transform 1 0 6760 0 1 0
+box -4 0 54 150
+use NAND2  fo_s3_g2
+timestamp 1794495937
+transform 1 0 6810 0 1 0
+box -4 0 54 150
+use NAND3  fo_s3_g3
+timestamp 1794495937
+transform 1 0 6860 0 1 0
+box -4 0 74 150
+use NAND2  fo_s3_g4
+timestamp 1794495937
+transform 1 0 6930 0 1 0
+box -4 0 54 150
+use NAND2  fo_s3_g5
+timestamp 1794495937
+transform 1 0 6980 0 1 0
+box -4 0 54 150
+use NAND2  fo_s3_g6
+timestamp 1794495937
+transform 1 0 7060 0 1 0
+box -4 0 54 150
+use INVL  ld_cout_q
+timestamp 1794495937
+transform 1 0 7380 0 1 0
+box -4 0 34 150
+use INVL  ld_s0_q
+timestamp 1794495937
+transform 1 0 5980 0 1 0
+box -4 0 34 150
+use INVL  ld_s1_q
+timestamp 1794495937
+transform 1 0 6330 0 1 0
+box -4 0 34 150
+use INVL  ld_s2_q
+timestamp 1794495937
+transform 1 0 6680 0 1 0
+box -4 0 34 150
+use INVL  ld_s3_q
+timestamp 1794495937
+transform 1 0 7030 0 1 0
+box -4 0 34 150
+use INV  pg0_g
+timestamp 1794495937
+transform 1 0 3080 0 1 0
+box -4 0 34 150
+use NAND2  pg0_x1
+timestamp 1794495937
+transform 1 0 2880 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x2
+timestamp 1794495937
+transform 1 0 2930 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x3
+timestamp 1794495937
+transform 1 0 2980 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x4
+timestamp 1794495937
+transform 1 0 3030 0 1 0
+box -4 0 54 150
+use INV  pg1_g
+timestamp 1794495937
+transform 1 0 3510 0 1 0
+box -4 0 34 150
+use NAND2  pg1_x1
+timestamp 1794495937
+transform 1 0 3310 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x2
+timestamp 1794495937
+transform 1 0 3360 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x3
+timestamp 1794495937
+transform 1 0 3410 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x4
+timestamp 1794495937
+transform 1 0 3460 0 1 0
+box -4 0 54 150
+use INV  pg2_g
+timestamp 1794495937
+transform 1 0 5080 0 1 0
+box -4 0 34 150
+use NAND2  pg2_x1
+timestamp 1794495937
+transform 1 0 4880 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x2
+timestamp 1794495937
+transform 1 0 4930 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x3
+timestamp 1794495937
+transform 1 0 4980 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x4
+timestamp 1794495937
+transform 1 0 5030 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x1
+timestamp 1794495937
+transform 1 0 5310 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x2
+timestamp 1794495937
+transform 1 0 5360 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x3
+timestamp 1794495937
+transform 1 0 5410 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x4
+timestamp 1794495937
+transform 1 0 5460 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x1
+timestamp 1794495937
+transform 1 0 3110 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x2
+timestamp 1794495937
+transform 1 0 3160 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x3
+timestamp 1794495937
+transform 1 0 3210 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x4
+timestamp 1794495937
+transform 1 0 3260 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x1
+timestamp 1794495937
+transform 1 0 3540 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x2
+timestamp 1794495937
+transform 1 0 3590 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x3
+timestamp 1794495937
+transform 1 0 3640 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x4
+timestamp 1794495937
+transform 1 0 3690 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x1
+timestamp 1794495937
+transform 1 0 5110 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x2
+timestamp 1794495937
+transform 1 0 5160 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x3
+timestamp 1794495937
+transform 1 0 5210 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x4
+timestamp 1794495937
+transform 1 0 5260 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x1
+timestamp 1794495937
+transform 1 0 5510 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x2
+timestamp 1794495937
+transform 1 0 5560 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x3
+timestamp 1794495937
+transform 1 0 5610 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x4
+timestamp 1794495937
+transform 1 0 5660 0 1 0
+box -4 0 54 150
+use top4_route  top4_route_0
+timestamp 1794496345
+transform 1 0 0 0 1 0
+box 0 0 7458 353
+<< end >>

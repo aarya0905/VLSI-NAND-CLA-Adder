@@ -1,0 +1,15 @@
+[timestart] 0
+@28
+tb_simd8.simd
+@22
+tb_simd8.a[7:0]
+@22
+tb_simd8.b[7:0]
+@28
+tb_simd8.cin
+@22
+tb_simd8.s2[7:0]
+@28
+tb_simd8.x2
+@28
+tb_simd8.co2

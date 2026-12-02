@@ -1,0 +1,26 @@
+read_verilog ../rtl/cla4_behav.v
+synth -top cla4_behav
+abc -g AND,NAND,OR,NOR,XOR,XNOR
+opt_clean
+tee -o cla4_stat.txt stat
+write_verilog -noattr cla4_synth.v
+design -reset
+
+read_verilog ../rtl/cla4_behav.v ../rtl/top4.v
+synth_xilinx -flatten -top top4 -family xc7
+tee -o top4_fpga_stat.txt stat
+write_verilog -noattr top4_fpga_synth.v
+
+design -reset
+read_verilog ../rtl/cla4_behav.v ../rtl/simd8.v
+synth -flatten -top simd8_behav
+abc -g AND,NAND,OR,NOR,XOR,XNOR
+opt_clean
+tee -o simd8_stat.txt stat
+write_verilog -noattr simd8_synth.v
+
+design -reset
+read_verilog ../rtl/cla4_behav.v ../rtl/simd8.v
+synth_xilinx -flatten -top simd8_behav -family xc7
+tee -o simd8_fpga_stat.txt stat
+write_verilog -noattr simd8_fpga_synth.v

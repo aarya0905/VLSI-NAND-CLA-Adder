@@ -1,0 +1,15 @@
+[timestart] 0
+@22
+tb_cla4.a[3:0]
+@22
+tb_cla4.b[3:0]
+@28
+tb_cla4.c0
+@22
+tb_cla4.s1[3:0]
+@28
+tb_cla4.co1
+@22
+tb_cla4.s2[3:0]
+@28
+tb_cla4.co2

@@ -1,0 +1,84 @@
+magic
+tech scmos
+timestamp 1794496343
+use INV  pg0_g
+timestamp 1794495937
+transform 1 0 200 0 1 0
+box -4 0 34 150
+use NAND2  pg0_x1
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x2
+timestamp 1794495937
+transform 1 0 50 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x3
+timestamp 1794495937
+transform 1 0 100 0 1 0
+box -4 0 54 150
+use NAND2  pg0_x4
+timestamp 1794495937
+transform 1 0 150 0 1 0
+box -4 0 54 150
+use INV  pg1_g
+timestamp 1794495937
+transform 1 0 430 0 1 0
+box -4 0 34 150
+use NAND2  pg1_x1
+timestamp 1794495937
+transform 1 0 230 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x2
+timestamp 1794495937
+transform 1 0 280 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x3
+timestamp 1794495937
+transform 1 0 330 0 1 0
+box -4 0 54 150
+use NAND2  pg1_x4
+timestamp 1794495937
+transform 1 0 380 0 1 0
+box -4 0 54 150
+use INV  pg2_g
+timestamp 1794495937
+transform 1 0 660 0 1 0
+box -4 0 34 150
+use NAND2  pg2_x1
+timestamp 1794495937
+transform 1 0 460 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x2
+timestamp 1794495937
+transform 1 0 510 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x3
+timestamp 1794495937
+transform 1 0 560 0 1 0
+box -4 0 54 150
+use NAND2  pg2_x4
+timestamp 1794495937
+transform 1 0 610 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x1
+timestamp 1794495937
+transform 1 0 690 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x2
+timestamp 1794495937
+transform 1 0 740 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x3
+timestamp 1794495937
+transform 1 0 790 0 1 0
+box -4 0 54 150
+use NAND2  pg3_x4
+timestamp 1794495937
+transform 1 0 840 0 1 0
+box -4 0 54 150
+use pg_route  pg_route_0
+timestamp 1794496343
+transform 1 0 0 0 1 0
+box 0 0 888 193
+<< end >>

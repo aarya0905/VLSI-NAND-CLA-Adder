@@ -1,0 +1,72 @@
+magic
+tech scmos
+timestamp 1794496344
+use NAND2  sm0_x1
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x2
+timestamp 1794495937
+transform 1 0 50 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x3
+timestamp 1794495937
+transform 1 0 100 0 1 0
+box -4 0 54 150
+use NAND2  sm0_x4
+timestamp 1794495937
+transform 1 0 150 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x1
+timestamp 1794495937
+transform 1 0 200 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x2
+timestamp 1794495937
+transform 1 0 250 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x3
+timestamp 1794495937
+transform 1 0 300 0 1 0
+box -4 0 54 150
+use NAND2  sm1_x4
+timestamp 1794495937
+transform 1 0 350 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x1
+timestamp 1794495937
+transform 1 0 400 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x2
+timestamp 1794495937
+transform 1 0 450 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x3
+timestamp 1794495937
+transform 1 0 500 0 1 0
+box -4 0 54 150
+use NAND2  sm2_x4
+timestamp 1794495937
+transform 1 0 550 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x1
+timestamp 1794495937
+transform 1 0 600 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x2
+timestamp 1794495937
+transform 1 0 650 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x3
+timestamp 1794495937
+transform 1 0 700 0 1 0
+box -4 0 54 150
+use NAND2  sm3_x4
+timestamp 1794495937
+transform 1 0 750 0 1 0
+box -4 0 54 150
+use sumblk_route  sumblk_route_0
+timestamp 1794496344
+transform 1 0 0 0 1 0
+box 0 0 798 193
+<< end >>

@@ -1,0 +1,126 @@
+magic
+tech scmos
+timestamp 1796210155
+<< checkpaint >>
+rect 106 188 243 192
+rect 106 170 311 188
+rect 11 161 311 170
+rect -48 152 311 161
+rect -61 143 311 152
+rect -61 123 328 143
+rect -67 -67 329 123
+<< metal1 >>
+rect 219 116 239 121
+rect 202 107 226 112
+rect 83 98 99 103
+rect 24 89 48 94
+rect 11 80 130 85
+rect 135 80 155 85
+rect 123 71 142 76
+rect 147 71 256 76
+rect 41 62 61 67
+rect 66 62 90 67
+rect 95 62 184 67
+rect 6 25 10 28
+rect 36 25 40 28
+rect 48 25 52 28
+rect 78 25 82 28
+rect 90 25 94 28
+rect 130 25 134 28
+rect 142 25 146 28
+rect 172 25 176 28
+rect 184 25 188 28
+rect 214 25 218 28
+rect 226 25 230 28
+rect 256 25 260 28
+rect 104 21 108 25
+<< m2contact >>
+rect 214 116 219 121
+rect 239 116 244 121
+rect 197 107 202 112
+rect 226 107 231 112
+rect 78 98 83 103
+rect 99 98 104 103
+rect 19 89 24 94
+rect 48 89 53 94
+rect 6 80 11 85
+rect 130 80 135 85
+rect 155 80 160 85
+rect 118 71 123 76
+rect 142 71 147 76
+rect 256 71 261 76
+rect 36 62 41 67
+rect 61 62 66 67
+rect 90 62 95 67
+rect 184 62 189 67
+rect 6 28 11 33
+rect 19 32 24 37
+rect 36 28 41 33
+rect 48 28 53 33
+rect 61 32 66 37
+rect 78 28 83 33
+rect 90 28 95 33
+rect 118 28 123 33
+rect 130 28 135 33
+rect 142 28 147 33
+rect 155 32 160 37
+rect 172 28 177 33
+rect 184 28 189 33
+rect 197 32 202 37
+rect 214 28 219 33
+rect 226 28 231 33
+rect 239 32 244 37
+rect 256 28 261 33
+rect 99 20 104 25
+<< metal2 >>
+rect 7 33 10 80
+rect 20 37 23 89
+rect 37 33 40 62
+rect 49 33 52 89
+rect 62 37 65 62
+rect 79 33 82 98
+rect 91 33 94 62
+rect 100 25 103 98
+rect 119 33 122 71
+rect 131 33 134 80
+rect 143 33 146 71
+rect 156 37 159 80
+rect 173 33 176 125
+rect 185 33 188 62
+rect 198 37 201 107
+rect 215 33 218 116
+rect 227 33 230 107
+rect 240 37 243 116
+rect 257 33 260 71
+use nand2_mouse  nand2_mouse_0
+timestamp 1794843955
+transform 1 0 21 0 1 28
+box -21 -28 21 28
+use nand2_mouse  nand2_mouse_1
+timestamp 1794843955
+transform 1 0 63 0 1 28
+box -21 -28 21 28
+use nand2_mouse  nand2_mouse_2
+timestamp 1794843955
+transform 1 0 157 0 1 28
+box -21 -28 21 28
+use nand2_mouse  nand2_mouse_3
+timestamp 1794843955
+transform 1 0 199 0 1 28
+box -21 -28 21 28
+use nand2_mouse  nand2_mouse_4
+timestamp 1794843955
+transform 1 0 241 0 1 28
+box -21 -28 21 28
+use nand3_mouse  nand3_mouse_0
+timestamp 1794844712
+transform 1 0 110 0 1 28
+box -26 -28 26 28
+<< labels >>
+rlabel m2contact 78 98 83 103 0 clk
+rlabel m2contact 197 107 202 112 0 q
+rlabel m2contact 214 116 219 121 0 qb
+rlabel metal2 173 122 176 125 0 d
+rlabel space 0 51 262 55 0 VDD
+rlabel space 0 1 262 5 0 GND
+<< end >>

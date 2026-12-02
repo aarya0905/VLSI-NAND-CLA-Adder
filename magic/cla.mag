@@ -1,0 +1,80 @@
+magic
+tech scmos
+timestamp 1794496344
+use NAND2  cl_c1
+timestamp 1794495937
+transform 1 0 50 0 1 0
+box -4 0 54 150
+use NAND3  cl_c2
+timestamp 1794495937
+transform 1 0 220 0 1 0
+box -4 0 74 150
+use NAND4  cl_c3
+timestamp 1794495937
+transform 1 0 500 0 1 0
+box -4 0 94 150
+use NAND2  cl_c4
+timestamp 1794495937
+transform 1 0 1090 0 1 0
+box -4 0 54 150
+use NAND4  cl_G
+timestamp 1794495937
+transform 1 0 800 0 1 0
+box -4 0 94 150
+use INV  cl_Gb
+timestamp 1794495937
+transform 1 0 890 0 1 0
+box -4 0 34 150
+use NAND4  cl_Pb
+timestamp 1794495937
+transform 1 0 920 0 1 0
+box -4 0 94 150
+use INV  cl_P
+timestamp 1794495937
+transform 1 0 1010 0 1 0
+box -4 0 34 150
+use NAND2  cl_t10
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 54 150
+use NAND3  cl_t20
+timestamp 1794495937
+transform 1 0 150 0 1 0
+box -4 0 74 150
+use NAND2  cl_t21
+timestamp 1794495937
+transform 1 0 100 0 1 0
+box -4 0 54 150
+use NAND4  cl_t30
+timestamp 1794495937
+transform 1 0 410 0 1 0
+box -4 0 94 150
+use NAND3  cl_t31
+timestamp 1794495937
+transform 1 0 340 0 1 0
+box -4 0 74 150
+use NAND2  cl_t32
+timestamp 1794495937
+transform 1 0 290 0 1 0
+box -4 0 54 150
+use NAND2  cl_t40
+timestamp 1794495937
+transform 1 0 1040 0 1 0
+box -4 0 54 150
+use NAND4  cl_t41
+timestamp 1794495937
+transform 1 0 710 0 1 0
+box -4 0 94 150
+use NAND3  cl_t42
+timestamp 1794495937
+transform 1 0 640 0 1 0
+box -4 0 74 150
+use NAND2  cl_t43
+timestamp 1794495937
+transform 1 0 590 0 1 0
+box -4 0 54 150
+use cla_route  cla_route_0
+timestamp 1794496344
+transform 1 0 0 0 1 0
+box 0 0 1138 243
+<< end >>

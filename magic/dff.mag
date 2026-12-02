@@ -1,0 +1,32 @@
+magic
+tech scmos
+timestamp 1794496343
+use dff_route  dff_route_0
+timestamp 1794496343
+transform 1 0 0 0 1 0
+box 0 0 318 193
+use NAND2  ff_g1
+timestamp 1794495937
+transform 1 0 0 0 1 0
+box -4 0 54 150
+use NAND2  ff_g2
+timestamp 1794495937
+transform 1 0 50 0 1 0
+box -4 0 54 150
+use NAND3  ff_g3
+timestamp 1794495937
+transform 1 0 100 0 1 0
+box -4 0 74 150
+use NAND2  ff_g4
+timestamp 1794495937
+transform 1 0 170 0 1 0
+box -4 0 54 150
+use NAND2  ff_g5
+timestamp 1794495937
+transform 1 0 220 0 1 0
+box -4 0 54 150
+use NAND2  ff_g6
+timestamp 1794495937
+transform 1 0 270 0 1 0
+box -4 0 54 150
+<< end >>
