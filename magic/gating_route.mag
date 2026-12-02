@@ -1,0 +1,39 @@
+magic
+tech scmos
+timestamp 1794496347
+<< checkpaint >>
+rect -15 240 125 250
+rect -35 230 155 240
+rect -65 213 175 230
+rect -67 90 175 213
+rect -67 79 174 90
+rect -67 -67 71 79
+<< metal1 >>
+rect 0 138 4 146
+rect 0 0 4 8
+<< metal2 >>
+rect 38 168 82 172
+rect 28 158 72 162
+<< m3contact >>
+rect 52 177 58 183
+rect 32 167 38 173
+rect 82 167 88 173
+rect 2 157 8 163
+rect 22 157 28 163
+rect 72 157 78 163
+rect 102 157 108 163
+<< metal3 >>
+rect 3 146 7 157
+rect 23 146 27 157
+rect 33 146 37 167
+rect 53 146 57 177
+rect 73 146 77 157
+rect 83 146 87 167
+rect 103 146 107 157
+<< labels >>
+rlabel m3contact 2 158 6 162 1 simd
+rlabel m3contact 52 178 56 182 1 cout0
+rlabel m3contact 102 158 106 162 1 cin1
+rlabel metal1 0 138 4 146 1 VDD
+rlabel metal1 0 0 4 8 1 GND
+<< end >>
