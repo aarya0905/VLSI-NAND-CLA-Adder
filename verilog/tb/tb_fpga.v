@@ -5,13 +5,13 @@ module tb_fpga;
   reg [15:0] sw1, sw2;
   reg btnL, btnR, btnU;
   wire [15:0] led1, led2;
-  wire [7:0] ja1, ja2;
+  wire [3:0] btn = {1'b0, btnU, btnR, btnL};
   integer errors, i;
   reg [4:0] e4;
   reg [8:0] e8;
 
-  fpga_part1 p1(clk, sw1, led1, ja1);
-  fpga_part2 p2(clk, sw2, btnL, btnR, btnU, led2, ja2);
+  fpga_part1 p1(clk, sw1, led1);
+  fpga_part2 p2(clk, sw2, btn, led2);
 
   always #5 clk = ~clk;
 

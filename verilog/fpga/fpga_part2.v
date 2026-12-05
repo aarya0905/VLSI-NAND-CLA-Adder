@@ -1,4 +1,4 @@
-module fpga_part2(input clk, input [15:0] sw, input btnL, input btnR, input btnU, output [15:0] led, output [7:0] ja);
+module fpga_part2(input clk, input [15:0] sw, input [3:0] btn, output [15:0] led);
   reg [7:0] div = 0;
   reg [8:0] count = 0;
   wire slow_clk = div[7];
@@ -14,10 +14,10 @@ module fpga_part2(input clk, input [15:0] sw, input btnL, input btnR, input btnU
   always @(posedge slow_clk) count <= count + 1;
 
   always @(posedge slow_clk) begin
-    a_r    <= btnU ? count[7:0] : sw[7:0];
+    a_r    <= btn[2] ? count[7:0] : sw[7:0];
     b_r    <= sw[15:8];
-    cin_r  <= btnU ? count[8] : btnL;
-    simd_r <= btnR;
+    cin_r  <= btn[2] ? count[8] : btn[0];
+    simd_r <= btn[1];
     s_q    <= s;
     co_q   <= co;
     co0_q  <= co0;
@@ -27,5 +27,4 @@ module fpga_part2(input clk, input [15:0] sw, input btnL, input btnR, input btnU
   assign cin1 = co0 & ~simd_r;
 
   assign led = {2'b0, simd_r, 3'b0, co0_q, co_q, s_q};
-  assign ja  = {co_q, s_q[7], s_q[3], cin1, co0, cin_r, simd_r, slow_clk};
 endmodule
